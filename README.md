@@ -5,7 +5,6 @@
 ### *"좋은 코드를 만들고 싶은 개발자 송민우입니다."*
 
 [![Blog](https://img.shields.io/badge/Blog-minu0807.tistory.com-orange?style=flat-square&logo=tistory)](https://minu0807.tistory.com/)
-[![Chatbot](https://img.shields.io/badge/Chatbot-Claude_AI-blueviolet?style=flat-square&logo=anthropic)](https://chatbot-olive-gamma-96.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-smw0807@gmail.com-red?style=flat-square&logo=gmail)](mailto:smw0807@gmail.com)
 
 </div>
