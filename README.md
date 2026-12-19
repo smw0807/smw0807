@@ -66,6 +66,7 @@
 
 | 프로젝트 | 설명 | 기술 스택 | 링크 |
 |----------|------|-----------|------|
+| **다음판 콜?** | 미니게임을 통한 점수내기 서비스 | Next.js 16, Nest.js 12, Supabase | [배포](https://www.next-round-call.com/) |
 | **YouTube Timeline Memo** | 유튜브 타임라인 메모 서비스 | Next.js 16, Firebase | [배포](https://www.yttm.kr/) |
 | **PUBG Your Team** | 배틀그라운드 팀 구하기 | Nuxt3, Firebase | [배포](https://pubg-your-team.vercel.app/) |
 | **PUBG Stats Dashboard** | PUBG 전적 분석 대시보드 | Next.js 15, Tailwind CSS, PUBG API | [배포](https://pubg-stats-dashboard.vercel.app/) |
